@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#fb7185" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="#0a0a0a"/>
+  <rect x="60" y="60" width="1080" height="780" rx="48" fill="url(#g)" filter="url(#s)"/>
+  <g fill="#fff" opacity="0.92">
+    <text x="120" y="180" font-family="Inter, ui-sans-serif, system-ui" font-size="56" font-weight="700">Mojari</text>
+    <text x="120" y="250" font-family="Inter, ui-sans-serif, system-ui" font-size="28" opacity="0.85">Indian Souvenir Store • Sample image</text>
+  </g>
+  <g opacity="0.9">
+    <circle cx="920" cy="270" r="110" fill="#fbbf24" fill-opacity="0.25"/>
+    <circle cx="980" cy="330" r="140" fill="#38bdf8" fill-opacity="0.18"/>
+    <circle cx="880" cy="390" r="170" fill="#fb7185" fill-opacity="0.16"/>
+  </g>
+</svg>
